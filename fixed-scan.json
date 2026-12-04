@@ -1,0 +1,21 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a23bca-81fd-704a-b035-a33126d04316",
+  "CreatedAt": "2026-12-03T15:04:17.02102+03:00",
+  "ArtifactName": "outputs/portfolio-final/projects/release-policy/fixtures/fixed",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "Dockerfile",
+      "Class": "config",
+      "Type": "dockerfile",
+      "MisconfSummary": {
+        "Successes": 27,
+        "Failures": 0
+      }
+    }
+  ]
+}

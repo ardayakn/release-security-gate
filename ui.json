@@ -1,0 +1,6 @@
+{
+  "TITLE": "Yayın Güvenliği",
+  "DESCRIPTION": "Trivy tarama bulgularını ve süreli istisnaları yayın politikasıyla değerlendirin.",
+  "INPUT_HELP": "report Trivy JSON çıktısıdır. exceptions isteğe bağlı istisna listesidir.",
+  "LIMIT": "Tarama için scan.py, rapor değerlendirmesi için gate.py kullanılabilir."
+}
