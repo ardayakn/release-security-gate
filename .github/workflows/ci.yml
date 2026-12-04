@@ -9,11 +9,5 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Unit tests
         run: python3 -B -m unittest discover -v
-      - name: Verify real scan policy decisions
-        run: |
-          python3 - <<'PY'
-          import json
-          print("Reports are included; policy regressions are covered by unit tests.")
-          for name in ["unsafe-scan.json", "fixed-scan.json", "dependency-scan.json"]:
-              assert "Results" in json.load(open(name)), name
-          PY
+      - name: Verify unsafe and fixed Trivy policy decisions
+        run: python3 -B check_scans.py
